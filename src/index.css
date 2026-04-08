@@ -1,0 +1,34 @@
+
+/* Heading styling */
+.header {
+  color: black;
+  font-size: 24px;
+  margin-bottom: 20px;
+}
+
+/* Details table styling */
+.details {
+  width: 50%;
+  border-collapse: collapse;
+  margin: 20px 0;
+}
+ 
+.details th, .details td {
+  border: 1px solid black;
+  padding: 8px;
+  text-align: left;
+}
+ 
+.details th {
+  background-color: wheat;
+  color: black;
+  font-weight: bold;
+}
+ 
+.details tr:nth-child(even) {
+  background-color: lightgray;
+}
+ 
+.details tr:hover {
+  background-color: lightcyan;
+}
